@@ -21,6 +21,7 @@
 <!-- DESCRIPTION -->
 <h3>A curated list of plugins, themes, agents, and resources for <a href="https://opencode.ai/">Opencode</a>.</h3>
 <h3>The AI coding agent for the terminal, built by the team at <a href="https://github.com/anomalyco">Anomaly</a>.</h3>
+<p><em>Fork of <a href="https://github.com/awesome-opencode/awesome-opencode">awesome-opencode/awesome-opencode</a>. Self-maintained by <a href="https://github.com/Svtter">@Svtter</a> with curated PR reviews.</em></p>
 
 <br>
 
@@ -665,7 +666,7 @@
 </details>
 
 <br>
-<a href="https://github.com/awesome-opencode/awesome-opencode/blob/main/contributing.md"><b>➕ Add a Plugin via PR</b></a>
+<a href="https://github.com/Svtter/awesome-opencode/blob/main/contributing.md"><b>➕ Add a Plugin via PR</b></a>
 </details>
 
 <br>
@@ -713,7 +714,7 @@
 </details>
 
 <br>
-<a href="https://github.com/awesome-opencode/awesome-opencode/blob/main/contributing.md"><b>➕ Add a Theme via PR</b></a>
+<a href="https://github.com/Svtter/awesome-opencode/blob/main/contributing.md"><b>➕ Add a Theme via PR</b></a>
 </details>
 
 <br>
@@ -761,7 +762,7 @@
 </details>
 
 <br>
-<a href="https://github.com/awesome-opencode/awesome-opencode/blob/main/contributing.md"><b>➕ Add an Agent via PR</b></a>
+<a href="https://github.com/Svtter/awesome-opencode/blob/main/contributing.md"><b>➕ Add an Agent via PR</b></a>
 </details>
 
 <br>
@@ -944,6 +945,15 @@
 </details>
 
 <details>
+  <summary><b>Opencode Actions</b> <img src="https://badgen.net/github/stars/Svtter/opencode-actions" height="14"/> - <i>Reusable GitHub Actions for installing and running OpenCode in CI/CD workflows</i></summary>
+  <blockquote>
+    A collection of reusable GitHub Actions that make it easy to integrate OpenCode into your CI/CD pipelines. Includes actions for PR review, architecture review, spec coverage checking, and one-step opencode setup and execution. Supports caching, retry logic, and multiple LLM providers.
+    <br><br>
+    <a href="https://github.com/Svtter/opencode-actions">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
   <summary><b>Opencode DDEV</b> <img src="https://badgen.net/github/stars/JUVOJustin/opencode-ddev" height="14"/> - <i>DDEV container wrapper</i></summary>
   <blockquote>
     Wraps bash commands to execute inside the DDEV container (Docker-based PHP development environments).
@@ -976,15 +986,6 @@
     Session management tool for opencode to track and organise coding sessions.
     <br><br>
     <a href="https://github.com/malhashemi/opencode-sessions">🔗 <b>View Repository</b></a>
-  </blockquote>
-</details>
-
-<details>
-  <summary><b>Opencode Skills</b> <img src="https://badgen.net/github/stars/malhashemi/opencode-skills" height="14"/> - <i>Skills management</i></summary>
-  <blockquote>
-    Skills management system for organising and tracking opencode capabilities.
-    <br><br>
-    <a href="https://github.com/malhashemi/opencode-skills">🔗 <b>View Repository</b></a>
   </blockquote>
 </details>
 
@@ -1061,7 +1062,7 @@
 </details>
 
 <br>
-<a href="https://github.com/awesome-opencode/awesome-opencode/blob/main/contributing.md"><b>➕ Add a Project via PR</b></a>
+<a href="https://github.com/Svtter/awesome-opencode/blob/main/contributing.md"><b>➕ Add a Project via PR</b></a>
 </details>
 
 <br>
@@ -1100,7 +1101,7 @@
 </details>
 
 <br>
-<a href="https://github.com/awesome-opencode/awesome-opencode/blob/main/contributing.md"><b>➕ Add a Resource via PR</b></a>
+<a href="https://github.com/Svtter/awesome-opencode/blob/main/contributing.md"><b>➕ Add a Resource via PR</b></a>
 </details>
 
 <br><br>
@@ -1108,7 +1109,7 @@
 <div align="center">
 <h3>🤝 Contributing</h3>
 Found an Awesome Opencode project? <br>
-<a href="https://github.com/awesome-opencode/awesome-opencode/blob/main/contributing.md"><b>Submit a Pull Request</b></a> to add it to the list!
+<a href="https://github.com/Svtter/awesome-opencode/blob/main/contributing.md"><b>Submit a Pull Request</b></a> to add it to the list!
 <br><br>
 <sub>Released under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>.</sub>
 </div>
